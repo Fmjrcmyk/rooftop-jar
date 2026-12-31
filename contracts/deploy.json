@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "RooftopJar54ad",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
